@@ -18,6 +18,9 @@ dependencies = {
 
 build = {
    type = "builtin",
+
+   modules = {},
+
    install = {
       bin = {
          ["vpn-tool"] = "vpn-tool.lua"
